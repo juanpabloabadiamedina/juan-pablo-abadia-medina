@@ -27,3 +27,35 @@ Diferenciamos ideas, prototipos y soluciones implementadas. Documentamos las lim
 - [Artículos técnicos en Hashnode](https://hashnode.com/@juanpabloabadia)
 
 ¿Qué problema te gustaría explorar con esta comunidad?
+
+## Handoff note exercise
+
+Use a fictional artifact to practice explaining the next action to another contributor.
+
+### Prepare the note
+
+- Artifact and version:
+- Purpose of this handoff:
+- Requested action:
+- What remains unresolved:
+- Review criterion:
+- Where feedback belongs:
+- What to do if information is missing:
+
+### Ask for an interpretation
+
+Give another person the artifact and note. Ask them to describe what they would do next before performing the task.
+
+Record:
+
+- Action they understood:
+- Information they could not find:
+- Question raised:
+- Proposed clarification:
+- What still needs checking:
+
+For example, comments on fictional routing categories should not be mistaken for authorization to use those categories with real requests.
+
+This is a manual documentation exercise. It does not establish production performance or provide an approval mechanism.
+
+Juan Pablo Abadía Medina
